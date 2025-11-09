@@ -1,0 +1,9 @@
+task_id,priority,arrival_time,scheduled_start,scheduled_end,duration,wait_time,assigned_resources
+T001,5,60,480,600,120,420,"{""OR"": ""OR1"", ""Surgeon"": ""S1"", ""Nurse"": ""N1""}"
+T005,5,180,180,210,30,0,"{""ER_Bed"": ""ER1"", ""Doctor"": ""D1""}"
+T003,4,120,540,630,90,420,"{""OR"": ""OR2"", ""Surgeon"": ""S2"", ""Nurse"": ""N1""}"
+T007,4,240,600,720,120,360,"{""OR"": ""OR1"", ""Surgeon"": ""S1"", ""Nurse"": ""N1""}"
+T002,3,90,480,540,60,390,"{""CT_Scanner"": ""CT1"", ""Radiologist"": ""R1""}"
+T006,3,200,540,615,75,340,"{""MRI"": ""MRI1"", ""Radiologist"": ""R1""}"
+T004,2,150,150,195,45,0,"{""X_Ray"": ""XR1"", ""Technician"": ""T1""}"
+T008,2,270,270,320,50,0,"{""Lab"": ""LAB1"", ""Technician"": ""T1""}"
